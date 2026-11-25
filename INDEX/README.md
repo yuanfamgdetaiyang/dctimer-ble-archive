@@ -1,5 +1,17 @@
 # INDEX
 
+## 归档进度
+
+| 批次 | 状态 | 数量 | 体积 |
+|---|---|---:|---:|
+| **untagged**（无 tag、不可再生） | ✅ 2026-11-25 完成 | 111 / 111 | 2,348.61 MB |
+| milestones | 未开始 | — | — |
+| remainder | 未开始 | — | — |
+
+- Release：`archive-untagged`（tag 与 release 同名），111 个附件全部 `state=uploaded`，服务端 size 与本地逐一比对一致
+- 上传链路：本机 → 豆包 CDN → 云主机 `curl` 下载 → `sha256sum -c` 全通过 → `gh release upload`
+- 校验清单：根目录 `SHA256SUMS-untagged.txt`（`sha256sum -c` 直接可用）、`INDEX/untagged-2026-11-25.tsv`（name / size / sha256）
+
 ## 归档规模（2026-11-25 实测）
 
 | 项 | 数量 | 体积 |
